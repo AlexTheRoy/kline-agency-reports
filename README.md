@@ -11,11 +11,24 @@ Static client reporting site for The Kline Agency (GOAL account #899), deployed 
   - `Kline-Home-Campaign-Performance-Since-Launch-11-30-26.html`: Home quote funnel (ran Apr 21 to Aug 25)
   - `Kline-Lead-Marketplace-Performance-11-30-26.html`: Auto (LM) and Home (LM), Aug 25 through Nov 30, by month
   - `Kline-Inbound-Call-Review-11-30-26.html`
-  - `Kline-Most-Valuable-Prospect-11-30-26.html`: Auto and Home shopper attributes that hold the most binds, since launch (GOAL Analytics; quote funnels only)
+  - `Kline-Most-Valuable-Prospect-11-30-26.html`: shopper attributes that hold the most binds for Auto (LM), Home (LM), Auto and Home
   - `Kline-Monthly-Sales-by-Source-11-30-26.html`
   - `Kline-Source-ZIP-Sales-11-30-26.html` and `Kline-ZIP-Sales-11-30-26.csv`
 - Website & Research:
   - `Kline-ZIP-Sales-11-30-26.csv`: Michigan ZIP sales data
 - `vercel.json`: clean URLs, security headers, `noindex`
+
+## Reporting windows
+
+The hub and five reports (Campaign Overview, Lead Marketplace, Most Valuable Prospect, Monthly Sales by Source, Source & ZIP Sales) carry a reporting window toggle: 60 days, 90 days, 180 days and All time. All windows end Nov 30, 2026, the date of the newest status file:
+
+- 60 days: Oct 2 through Nov 30, 2026
+- 90 days: Sep 2 through Nov 30, 2026
+- 180 days: Jun 4 through Nov 30, 2026
+- All time: since launch, Apr 21 through Nov 30, 2026
+
+Every number in a window is counted on leads that arrived inside it. The choice is remembered across the site (localStorage key `goal-window`); `?w=60`, `?w=90`, `?w=180` or `?w=all` on any of these pages sets it. Auto (LM) and Home (LM) began Aug 25, so their 180 day and All time numbers match. The Auto, Home and Inbound Call Review reports cover the quote funnel run (Apr 21 to Aug 25) and have no toggle.
+
+Most Valuable Prospect now leads with Auto (LM) and Home (LM), built from lead records and the status files, followed by the two quote funnels from GOAL Analytics.
 
 No build step. Push to `main` and Vercel redeploys.
