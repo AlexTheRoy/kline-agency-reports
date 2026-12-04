@@ -11,7 +11,7 @@ Static client reporting site for The Kline Agency (GOAL account #899), deployed 
   - `Kline-Home-Campaign-Performance-Since-Launch-11-30-26.html`: Home quote funnel (ran Apr 21 to Aug 25)
   - `Kline-Lead-Marketplace-Performance-11-30-26.html`: Auto (LM) and Home (LM), Aug 25 through Nov 30, by month
   - `Kline-Inbound-Call-Review-11-30-26.html`
-  - `Kline-Most-Valuable-Prospect-11-30-26.html`: shopper attributes that hold the most binds for Auto (LM), Home (LM), Auto and Home
+  - `Kline-Most-Valuable-Prospect-11-30-26.html`: shopper attributes that hold the most binds for Auto (LM) and Home (LM), plus the Dec 4 lead source changes
   - `Kline-Monthly-Sales-by-Source-11-30-26.html`
   - `Kline-Source-ZIP-Sales-11-30-26.html` and `Kline-ZIP-Sales-11-30-26.csv`
 - Website & Research:
@@ -29,6 +29,6 @@ The hub and five reports (Campaign Overview, Lead Marketplace, Most Valuable Pro
 
 Every number in a window is counted on leads that arrived inside it. The choice is remembered across the site (localStorage key `goal-window`); `?w=60`, `?w=90`, `?w=180` or `?w=all` on any of these pages sets it. Auto (LM) and Home (LM) began Aug 25, so their 180 day and All time numbers match. The Auto, Home and Inbound Call Review reports cover the quote funnel run (Apr 21 to Aug 25) and have no toggle.
 
-Most Valuable Prospect now leads with Auto (LM) and Home (LM), built from lead records and the status files, followed by the two quote funnels from GOAL Analytics.
+Most Valuable Prospect covers Auto (LM) and Home (LM) only, built from lead records and the status files. Each campaign section opens with "What we changed on Dec 4, 2026": the lead sources given more or less focus that day, with the metric behind each and the next review date (Dec 18, 2026). The quote funnel sections were removed from this page on Dec 4; the Auto and Home reports still cover the quote funnels.
 
 No build step. Push to `main` and Vercel redeploys.
